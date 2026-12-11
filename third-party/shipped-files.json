@@ -12,54 +12,54 @@
       "sha256": "d96b3903053c73fa555a543a9e929f381d5357723ec90b203e3a064e6d1a281c"
     },
     {
-      "path": "assets/index-CHCm_7IV.js",
+      "path": "assets/index-BgpnFzez.js",
       "bytes": 194,
-      "sha256": "c474a2d0eab579e90d028d940eb3523b9d442c9206851ee323c36949e55e4fa7"
+      "sha256": "12c61bda409cd9f1b07aa2a56bcc5085d8a2dfa72dece2dea2d87ff19763047b"
     },
     {
-      "path": "assets/index-tzieF1Fs.js",
+      "path": "assets/index-wqdXYrL-.js",
       "bytes": 787,
-      "sha256": "6989a48415b94b657bd6cd49dae8790331b4241bbf0b210a58c9447cccee4248"
+      "sha256": "2e15ae5998dc617e6c8a952e6d9345b9cc113373b0c82ff183fc4693e32ccee1"
     },
     {
-      "path": "assets/StakeholderNotices-BUqFrRFG.js",
-      "bytes": 2024848,
-      "sha256": "52e78c073351009ea09474a59d5aeb30982f3486e44c3c5639a53376950b21e0"
+      "path": "assets/StakeholderNotices-DNixcmCf.js",
+      "bytes": 2025002,
+      "sha256": "69958a852a0abf17760c069203210331b5cabffb051a59f15ad21034935d8278"
     },
     {
-      "path": "assets/MixedRealityPresentation-DsSyb_3N.js",
+      "path": "assets/MixedRealityPresentation-Cx_P2Cy9.js",
       "bytes": 3597,
-      "sha256": "282cde2e1c7e5fbc9fdccb5bc1141cdd0c69fb578b54b2a6904e44c68061f543"
+      "sha256": "65267ddf55b689b0b3a2017d0e6b405f8eadf842c8ecdbdfe9140a981a9b6281"
     },
     {
-      "path": "assets/NatureExperience-CHtkPYhy.js",
-      "bytes": 27640,
-      "sha256": "696219ae1f900e0a963f359701046f3ffc94e3b7c53186476fd7e07aa4385b79"
+      "path": "assets/NatureExperience-B0rs6ANy.js",
+      "bytes": 27768,
+      "sha256": "7ab20d84e2450a4003c0720fb42ae88a85d877106ea4b380806b22f929a5db92"
     },
     {
-      "path": "assets/NegativeThoughtsExperience-CpDCY368.js",
+      "path": "assets/NegativeThoughtsExperience-DbnwTJ9f.js",
       "bytes": 41581,
-      "sha256": "971be6859389acfd00059e39b41c3e3ddcadca60214fd885996d6d496d88c827"
+      "sha256": "0dc5c7f395e19fc398ad38423e3946a99fb0d14c10294a598d19de00c350ff84"
     },
     {
-      "path": "assets/FireflyBreathingSystem-8dW_x48t.js",
+      "path": "assets/FireflyBreathingSystem-BsSkTFH3.js",
       "bytes": 59973,
-      "sha256": "af80748bd48464528d496b6f2908b4391c8a60e7c95c6105829d999cd5b70727"
+      "sha256": "873a4659212471181da0a78270ab3a4875172bde3d25afed529e2869c4791a07"
     },
     {
-      "path": "assets/FireflyInput-rEC7fUwD.js",
+      "path": "assets/FireflyInput-CRbvIbWB.js",
       "bytes": 3469,
-      "sha256": "f01949d7823c5bdcb1e85706f544737f86ee60a8cbf3f7b7744e0b9ca3a5bb5c"
+      "sha256": "52d479a97ca722dc3a4ef6b52cd79a102fdc755b8347587e7e6eeeae2e48a35f"
     },
     {
-      "path": "assets/ReefBreathingSystem-DGPhm1aC.js",
+      "path": "assets/ReefBreathingSystem-DTcCyKDz.js",
       "bytes": 97376,
-      "sha256": "4d78d953a8f1b70b534693a70812b99fa748772d52a726bfecb0c99929142784"
+      "sha256": "f77a595c24f0495abac44db8d86b5de31dfa0dbeb77d6128b240e39a0203fb18"
     },
     {
-      "path": "assets/ExperienceXRControls-D5U1AYp5.js",
+      "path": "assets/ExperienceXRControls-tOA9nA3u.js",
       "bytes": 6777,
-      "sha256": "e2310506f9a3d95b53e78d8e5a1f3846f666a1777d3b9860b27f1056bd51af4d"
+      "sha256": "51a7f8734e2c99fe85efe914f389dce6c272fc9945cbd0255d43b67a99a0ea53"
     },
     {
       "path": "assets/BreathEngine-BZWmQbMT.js",
@@ -67,9 +67,9 @@
       "sha256": "b84bf22ec72875f2a8e11d9ec47610b073fc125980f226504f53544abef2194c"
     },
     {
-      "path": "assets/world-initializer-CQ9Nv1KV.js",
+      "path": "assets/world-initializer-XWCz5A3Q.js",
       "bytes": 45236,
-      "sha256": "43758eb2bd2a0fb96ccadbec01ed57b5717197447ccddea2fa093e3899af8eef"
+      "sha256": "8a3f780fc336ab902070885cd7c5f0a32d9b2fa77dfdd4db0795729fc1e41c98"
     },
     {
       "path": "assets/worker-BkRtSCqm.js",
@@ -77,34 +77,84 @@
       "sha256": "74b3fbbc47142ea53249ee92af5a7b03da129eb0fd46dcc053383b738bd78af4"
     },
     {
-      "path": "assets/launcher-nETa9WN7.js",
+      "path": "assets/launcher-BKt8aMoL.js",
       "bytes": 5419,
-      "sha256": "d3e4bc5d20364a5575a5e0c6f3bec35c1a12afbd6403cacaa3f608588cfcd164"
+      "sha256": "43091505840f170b7ea6ec7ca6cc3f5680f029c73e58e5e776a0a1b301bddd8b"
     },
     {
-      "path": "assets/NatureExperienceCatalog-C9Rlumai.js",
-      "bytes": 747,
-      "sha256": "8b3d9c76d76c727aaaa8221b64a19f69f61484c4decf59eb0828d33901b2458b"
+      "path": "assets/NatureExperienceCatalog-BbvEPMVV.js",
+      "bytes": 2634,
+      "sha256": "f119b76dd1c2c83424aadbe251acc00cb05e81ab6920b04bb3f524d263590c64"
     },
     {
-      "path": "assets/start-experience-DSNGexo4.js",
+      "path": "assets/start-experience-CTPZG0HI.js",
       "bytes": 19608,
-      "sha256": "04f932a07dd1ffe1054ad8d5e583b1bfae53c1c20f0ccf2e4191a328f3fd8dfd"
+      "sha256": "7c594e7379d0a96bd4391777f8ef4af10ffd861b26fec1df0ef688ed451381c1"
     },
     {
-      "path": "assets/index-DRgNkJEl.js",
+      "path": "assets/index-BDxTpPtw.js",
       "bytes": 21286,
-      "sha256": "d5a3cf3787545518c82accee2214b5a117641007d00dd22a105c0e7ead3bba6a"
+      "sha256": "8f369883b8b9000077b62e63afa02fcd0d8677e7766d3b46a6531834b4a610b5"
     },
     {
-      "path": "assets/physics-runtime-XrXgP6vj.js",
+      "path": "assets/physics-runtime-D1vdP7Su.js",
       "bytes": 6353,
-      "sha256": "92538a8581795f8ab4f7f08a70c15fb5887db36cda492e5ca5d023e7e8e7cfd1"
+      "sha256": "5b01502bc6421906980c269b7eac03ba2e7f5132ed72be1afe84d9dce0729d69"
     },
     {
       "path": "assets/physics-worker-C0UdwKyG.js",
       "bytes": 7150,
       "sha256": "a6b2f06867a7755507638b019158e21edf25cf51f37ac6a1754ace0f75c8e13b"
+    },
+    {
+      "path": "images/nature/thumbnails/woodland-scatter.jpg",
+      "bytes": 83226,
+      "sha256": "39747e575a588bc58374abec1d0295f93bdc8dd98912541e85c15a2efd1ddd0b"
+    },
+    {
+      "path": "audio/nature/forest.mp3",
+      "bytes": 2561089,
+      "sha256": "0a9a8d3244389c18f5605ccbc8377aaa67b50de082bc512f64fb554a7621f98a"
+    },
+    {
+      "path": "videos/nature/woodland-scatter-2560.mp4",
+      "bytes": 25305858,
+      "sha256": "f97f314c59f10e7b1f24b884fa88edf259d355eda612c31715fc1b0334fee728"
+    },
+    {
+      "path": "videos/nature/woodland-scatter-3840.mp4",
+      "bytes": 41139166,
+      "sha256": "556add8664d326e30f56d808f8a835da3dd4b6a3d57ff684303866bc726e5cc6"
+    },
+    {
+      "path": "videos/nature/woodland-scatter-2048.mp4",
+      "bytes": 25331732,
+      "sha256": "97229f5e29b4aa36a0fa3e944794a11387f9d08918d514fb0845d0e31962ea50"
+    },
+    {
+      "path": "images/nature/thumbnails/ocean-oceanside.jpg",
+      "bytes": 23005,
+      "sha256": "9b98a41e2cd09a9b2e787dc14d3b8b72af3b17b6f57d445a334fa558cd6ba306"
+    },
+    {
+      "path": "videos/nature/ocean-oceanside-2560.mp4",
+      "bytes": 16565244,
+      "sha256": "b0054315f1996b29f3f32714fe6a4301cd5954cb79867031333ddd11c3377396"
+    },
+    {
+      "path": "videos/nature/ocean-oceanside-3840.mp4",
+      "bytes": 34358410,
+      "sha256": "b8c4e960e2169fe97239a780d7c0050300ec65b5195503815940928a4839b013"
+    },
+    {
+      "path": "videos/nature/ocean-oceanside-2048.mp4",
+      "bytes": 11058070,
+      "sha256": "2c1ee1d8a016e69be0781fc376a7ed84b158b15a6cb004f7c1a3f510a909901c"
+    },
+    {
+      "path": "audio/nature/ocean.mp3",
+      "bytes": 2861498,
+      "sha256": "8488478b205e35597f91f59f86cc6d50ac0d4c20658eed946a5f8ce812fa1fce"
     },
     {
       "path": "scenes/nature-retreat.iwsdk.scene.json",
@@ -133,8 +183,8 @@
     },
     {
       "path": "licenses/NATURE_STAKEHOLDER_ASSETS.md",
-      "bytes": 2325,
-      "sha256": "f8acb9e5ad7055ca40ff7da26e59fc9efb8ebb5ddc1baa8bd3ce4c7fa5948949"
+      "bytes": 6164,
+      "sha256": "5dc180cbd070c5ed9e46b79dfccc3739a659f0a252bd3e88f5386d703871580a"
     },
     {
       "path": "scenes/main.iwsdk.scene.json",
@@ -328,18 +378,18 @@
     },
     {
       "path": "third-party/runtime-assets.json",
-      "bytes": 12478,
-      "sha256": "986eb3a364a170925a1299e60b26691f67ba9cca8ea9136eba8c26c49229cf7a"
-    },
-    {
-      "path": "fireflies/index.html",
-      "bytes": 1066,
-      "sha256": "4ededa23aab03fc684a2a2f3ebef956e0141d943b5fd396b7648c6d2348a7ff3"
+      "bytes": 15405,
+      "sha256": "49793311f0b9abe71025f1ba2b854cd5ddc243c0b6cf83b08c44d4395cf79c19"
     },
     {
       "path": "index.html",
       "bytes": 698,
-      "sha256": "95934ff7a865495a4e860eb01a07e4c1f7a5b8df7c4016f05621266b4bb6ef89"
+      "sha256": "22bed47a79b2753e13b8506ea36f2ebe7c459cef36dec57e5ac9941a30c0d8c3"
+    },
+    {
+      "path": "fireflies/index.html",
+      "bytes": 1066,
+      "sha256": "c309bd74e826441411d12959e91c923de17d93ff511d04eacf959c57d49a9064"
     },
     {
       "path": "third-party/NOTICES.txt",
@@ -353,8 +403,8 @@
     },
     {
       "path": "credits.html",
-      "bytes": 2136,
-      "sha256": "937de32e1663971e3a5d3cc82fcd3058bd7597c87aa4bffe1443b9e32495e966"
+      "bytes": 2280,
+      "sha256": "05bf1107c357cc1bf64523a7a5b72d91550771742d9b8f9a54fb987a99adff50"
     },
     {
       "path": "third-party/release-status.json",
