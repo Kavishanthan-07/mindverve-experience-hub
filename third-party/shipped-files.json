@@ -2,49 +2,64 @@
   "selfExcluded": true,
   "files": [
     {
+      "path": "assets/NatureExperience-aEcs7Tmk.css",
+      "bytes": 1381,
+      "sha256": "d74a4f9eb24d5b54e4a305af20a5c2d98617854d3a47df2730e78f71dc174f0c"
+    },
+    {
       "path": "assets/launcher-Bi7p6Or2.css",
       "bytes": 3662,
       "sha256": "d96b3903053c73fa555a543a9e929f381d5357723ec90b203e3a064e6d1a281c"
     },
     {
-      "path": "assets/index-CYTQY-Jk.js",
+      "path": "assets/index-CHCm_7IV.js",
       "bytes": 194,
-      "sha256": "97877edccbf552be0b54b1c6f74de3673bae876ec2a62b2e3e683110bdadb2c7"
+      "sha256": "c474a2d0eab579e90d028d940eb3523b9d442c9206851ee323c36949e55e4fa7"
     },
     {
-      "path": "assets/index-Mm5tokSc.js",
-      "bytes": 745,
-      "sha256": "f138d04a8af2d08c0001a7d52168c20064c2f7678d393419ffa890cb8672bb9d"
+      "path": "assets/index-tzieF1Fs.js",
+      "bytes": 787,
+      "sha256": "6989a48415b94b657bd6cd49dae8790331b4241bbf0b210a58c9447cccee4248"
     },
     {
-      "path": "assets/StakeholderNotices-DHfGWED0.js",
-      "bytes": 2024354,
-      "sha256": "82482f5e7918a78fce6c68ffb46e459804e2713c04b6ca596948a78d1a31cfb7"
+      "path": "assets/StakeholderNotices-BUqFrRFG.js",
+      "bytes": 2024848,
+      "sha256": "52e78c073351009ea09474a59d5aeb30982f3486e44c3c5639a53376950b21e0"
     },
     {
-      "path": "assets/MixedRealityPresentation-JJoYLLRb.js",
+      "path": "assets/MixedRealityPresentation-DsSyb_3N.js",
       "bytes": 3597,
-      "sha256": "bcfb26067e16c26fe3185e5f6510c1d4fabcc5ff3b1ebdac96b48789ad58d9b4"
+      "sha256": "282cde2e1c7e5fbc9fdccb5bc1141cdd0c69fb578b54b2a6904e44c68061f543"
     },
     {
-      "path": "assets/NegativeThoughtsExperience-CqDOP3bq.js",
+      "path": "assets/NatureExperience-CHtkPYhy.js",
+      "bytes": 27640,
+      "sha256": "696219ae1f900e0a963f359701046f3ffc94e3b7c53186476fd7e07aa4385b79"
+    },
+    {
+      "path": "assets/NegativeThoughtsExperience-CpDCY368.js",
       "bytes": 41581,
-      "sha256": "7c08991bedeff0231baef584e66b93b664e87f8c221a7fdc4e5ff55c810fe5e6"
+      "sha256": "971be6859389acfd00059e39b41c3e3ddcadca60214fd885996d6d496d88c827"
     },
     {
-      "path": "assets/FireflyBreathingSystem-CD5Mf760.js",
+      "path": "assets/FireflyBreathingSystem-8dW_x48t.js",
       "bytes": 59973,
-      "sha256": "a5a9a2f3b77f1c62ad9c78d1975a218c72ff92562cb4e1a620f367d9cc825ff5"
+      "sha256": "af80748bd48464528d496b6f2908b4391c8a60e7c95c6105829d999cd5b70727"
     },
     {
-      "path": "assets/FireflyInput-BoeJVIT4.js",
+      "path": "assets/FireflyInput-rEC7fUwD.js",
       "bytes": 3469,
-      "sha256": "aa8b25f4a8f393dc9a1f38b768f852ba45135eba4f493cb1dd2fd667d6f07447"
+      "sha256": "f01949d7823c5bdcb1e85706f544737f86ee60a8cbf3f7b7744e0b9ca3a5bb5c"
     },
     {
-      "path": "assets/ReefBreathingSystem-DwbVzYIH.js",
-      "bytes": 102355,
-      "sha256": "5b9c264f88f027fe42a3b97eb7428ab7471612901063e9f3e351940efeacfd81"
+      "path": "assets/ReefBreathingSystem-DGPhm1aC.js",
+      "bytes": 97376,
+      "sha256": "4d78d953a8f1b70b534693a70812b99fa748772d52a726bfecb0c99929142784"
+    },
+    {
+      "path": "assets/ExperienceXRControls-D5U1AYp5.js",
+      "bytes": 6777,
+      "sha256": "e2310506f9a3d95b53e78d8e5a1f3846f666a1777d3b9860b27f1056bd51af4d"
     },
     {
       "path": "assets/BreathEngine-BZWmQbMT.js",
@@ -52,9 +67,9 @@
       "sha256": "b84bf22ec72875f2a8e11d9ec47610b073fc125980f226504f53544abef2194c"
     },
     {
-      "path": "assets/world-initializer-Bd6M8nQf.js",
-      "bytes": 45235,
-      "sha256": "311aa858c207770d9f29fb62c1cc45a01e9235b4527f1da24a1826d559d6ca8a"
+      "path": "assets/world-initializer-CQ9Nv1KV.js",
+      "bytes": 45236,
+      "sha256": "43758eb2bd2a0fb96ccadbec01ed57b5717197447ccddea2fa093e3899af8eef"
     },
     {
       "path": "assets/worker-BkRtSCqm.js",
@@ -62,29 +77,64 @@
       "sha256": "74b3fbbc47142ea53249ee92af5a7b03da129eb0fd46dcc053383b738bd78af4"
     },
     {
-      "path": "assets/launcher-ygbFu2Xj.js",
-      "bytes": 4960,
-      "sha256": "0f505b9034d93f4c0f7eb094ce4db429f4bf813639a1feb8ecbf01ca47a9d39e"
+      "path": "assets/launcher-nETa9WN7.js",
+      "bytes": 5419,
+      "sha256": "d3e4bc5d20364a5575a5e0c6f3bec35c1a12afbd6403cacaa3f608588cfcd164"
     },
     {
-      "path": "assets/start-experience-DF-HDh_X.js",
-      "bytes": 19142,
-      "sha256": "b5bb3c7513b886c442e43739c843ab1821a39ced138df92a209cc21f94b37faa"
+      "path": "assets/NatureExperienceCatalog-C9Rlumai.js",
+      "bytes": 747,
+      "sha256": "8b3d9c76d76c727aaaa8221b64a19f69f61484c4decf59eb0828d33901b2458b"
     },
     {
-      "path": "assets/index-Cz11LV__.js",
-      "bytes": 21283,
-      "sha256": "3e8915cec0ce1cf827d6948d5422879afdf53207bee902ddb3acfc4a2cdd1ada"
+      "path": "assets/start-experience-DSNGexo4.js",
+      "bytes": 19608,
+      "sha256": "04f932a07dd1ffe1054ad8d5e583b1bfae53c1c20f0ccf2e4191a328f3fd8dfd"
     },
     {
-      "path": "assets/physics-runtime-B_E5iARi.js",
+      "path": "assets/index-DRgNkJEl.js",
+      "bytes": 21286,
+      "sha256": "d5a3cf3787545518c82accee2214b5a117641007d00dd22a105c0e7ead3bba6a"
+    },
+    {
+      "path": "assets/physics-runtime-XrXgP6vj.js",
       "bytes": 6353,
-      "sha256": "cfb1bea2e955c95abe09e448c3abff6f6b36e07c9c902ade97c46a0c1eeb2c75"
+      "sha256": "92538a8581795f8ab4f7f08a70c15fb5887db36cda492e5ca5d023e7e8e7cfd1"
     },
     {
       "path": "assets/physics-worker-C0UdwKyG.js",
       "bytes": 7150,
       "sha256": "a6b2f06867a7755507638b019158e21edf25cf51f37ac6a1754ace0f75c8e13b"
+    },
+    {
+      "path": "scenes/nature-retreat.iwsdk.scene.json",
+      "bytes": 89,
+      "sha256": "31472b1d7a98b4cb497f3a17951f0c5108cedfaf3ef18e795f6247acb7ea9e70"
+    },
+    {
+      "path": "images/nature/thumbnails/waterfall.jpg",
+      "bytes": 31041,
+      "sha256": "6ce3fa9027179acc70663eeca3980126d0af8611ea10b12a4d2f6b64a22fd08a"
+    },
+    {
+      "path": "videos/nature/waterfall-balanced.mp4",
+      "bytes": 9792033,
+      "sha256": "4700840981067326a39c789f5235fce2de6a49f10c4526a0d8aee66563aae874"
+    },
+    {
+      "path": "videos/nature/waterfall-2048.mp4",
+      "bytes": 6999545,
+      "sha256": "64471993cf6293083a77b5417a32c03108ef0bd64d7e2a92578e23703f85e168"
+    },
+    {
+      "path": "audio/nature/waterfall.mp3",
+      "bytes": 2136965,
+      "sha256": "5dfdff20716aac62c848595defc234d2d6c2e77a7cf97d8d7ac103b114231dcb"
+    },
+    {
+      "path": "licenses/NATURE_STAKEHOLDER_ASSETS.md",
+      "bytes": 2325,
+      "sha256": "f8acb9e5ad7055ca40ff7da26e59fc9efb8ebb5ddc1baa8bd3ce4c7fa5948949"
     },
     {
       "path": "scenes/main.iwsdk.scene.json",
@@ -278,18 +328,18 @@
     },
     {
       "path": "third-party/runtime-assets.json",
-      "bytes": 10749,
-      "sha256": "c95f86af971d2cfff267049fcf8845b6cf7b251c5e2f49e62b6b8d026e82b306"
-    },
-    {
-      "path": "index.html",
-      "bytes": 698,
-      "sha256": "da9a5a3da3bbf7971f3c2eecd146e4106842a75d00d91f89113a16238728611a"
+      "bytes": 12478,
+      "sha256": "986eb3a364a170925a1299e60b26691f67ba9cca8ea9136eba8c26c49229cf7a"
     },
     {
       "path": "fireflies/index.html",
       "bytes": 1066,
-      "sha256": "de459b2b077f0c3d248fb576272ce961908ef06685f44f026b374abb90b1ef3a"
+      "sha256": "4ededa23aab03fc684a2a2f3ebef956e0141d943b5fd396b7648c6d2348a7ff3"
+    },
+    {
+      "path": "index.html",
+      "bytes": 698,
+      "sha256": "95934ff7a865495a4e860eb01a07e4c1f7a5b8df7c4016f05621266b4bb6ef89"
     },
     {
       "path": "third-party/NOTICES.txt",
@@ -303,13 +353,13 @@
     },
     {
       "path": "credits.html",
-      "bytes": 1814,
-      "sha256": "d65e405e1952303e66a169d9edc53d0c68f3b5ef02501582c8cb3ed64365fd5e"
+      "bytes": 2136,
+      "sha256": "937de32e1663971e3a5d3cc82fcd3058bd7597c87aa4bffe1443b9e32495e966"
     },
     {
       "path": "third-party/release-status.json",
-      "bytes": 261,
-      "sha256": "72ecb7fd4fa2973013c290cf94faffe9c0e65fed87ac407b8a6b7738b01d5bb9"
+      "bytes": 328,
+      "sha256": "2a424b8538f9b38e537fd3ced39611c01060c56ff67bb7a950f6d268c7869961"
     }
   ]
 }

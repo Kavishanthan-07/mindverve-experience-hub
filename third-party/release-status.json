@@ -1,10 +1,10 @@
 {
-  "status": "AWAITING_OWNER_VISUAL_REVIEW",
+  "status": "STAKEHOLDER_QUEST_TESTING",
   "licenseStatus": "PASS",
   "blockers": [],
   "unknownLegacyFiles": 0,
   "handsOnlyRepeatedFinish": "PASS_IWER_VR_MR_PHASE2C",
   "physicalQuest": "PENDING",
   "headphoneListening": "PENDING",
-  "published": false
+  "publication": "Audited stakeholder candidate; deployment result is recorded separately"
 }

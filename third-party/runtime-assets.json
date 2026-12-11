@@ -1,6 +1,48 @@
 {
   "assets": [
     {
+      "path": "scenes/nature-retreat.iwsdk.scene.json",
+      "bytes": 89,
+      "sha256": "31472b1d7a98b4cb497f3a17951f0c5108cedfaf3ef18e795f6247acb7ea9e70",
+      "license": "Project-authored / accompanying notice",
+      "source": "Mindverve project source"
+    },
+    {
+      "path": "images/nature/thumbnails/waterfall.jpg",
+      "bytes": 31041,
+      "sha256": "6ce3fa9027179acc70663eeca3980126d0af8611ea10b12a4d2f6b64a22fd08a",
+      "license": "CC-BY-4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180407_132600_Ess-Na-Crub_Waterfall.webm"
+    },
+    {
+      "path": "videos/nature/waterfall-balanced.mp4",
+      "bytes": 9792033,
+      "sha256": "4700840981067326a39c789f5235fce2de6a49f10c4526a0d8aee66563aae874",
+      "license": "CC-BY-4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180407_132600_Ess-Na-Crub_Waterfall.webm"
+    },
+    {
+      "path": "videos/nature/waterfall-2048.mp4",
+      "bytes": 6999545,
+      "sha256": "64471993cf6293083a77b5417a32c03108ef0bd64d7e2a92578e23703f85e168",
+      "license": "CC-BY-4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180407_132600_Ess-Na-Crub_Waterfall.webm"
+    },
+    {
+      "path": "audio/nature/waterfall.mp3",
+      "bytes": 2136965,
+      "sha256": "5dfdff20716aac62c848595defc234d2d6c2e77a7cf97d8d7ac103b114231dcb",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/Fabrizio84/sounds/458711/"
+    },
+    {
+      "path": "licenses/NATURE_STAKEHOLDER_ASSETS.md",
+      "bytes": 2325,
+      "sha256": "f8acb9e5ad7055ca40ff7da26e59fc9efb8ebb5ddc1baa8bd3ce4c7fa5948949",
+      "license": "Project-authored / accompanying notice",
+      "source": "Mindverve project source"
+    },
+    {
       "path": "scenes/main.iwsdk.scene.json",
       "bytes": 504,
       "sha256": "f1bd4056f877273d857be0384dd9b8015dd7cde89ee73be411f797465e0d448a",
